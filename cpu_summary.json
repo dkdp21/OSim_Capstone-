@@ -1,0 +1,35 @@
+{
+  "algorithm": "Round Robin",
+  "average_waiting": 9.25,
+  "average_turnaround": 14.75,
+  "results": [
+    {
+      "pid": "P1",
+      "start": 0,
+      "completion": 16,
+      "waiting": 11,
+      "turnaround": 16
+    },
+    {
+      "pid": "P2",
+      "start": 4,
+      "completion": 7,
+      "waiting": 3,
+      "turnaround": 6
+    },
+    {
+      "pid": "P3",
+      "start": 7,
+      "completion": 20,
+      "waiting": 10,
+      "turnaround": 18
+    },
+    {
+      "pid": "P4",
+      "start": 11,
+      "completion": 22,
+      "waiting": 13,
+      "turnaround": 19
+    }
+  ]
+}

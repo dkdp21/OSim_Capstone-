@@ -1,0 +1,4 @@
+algorithm,faults,hits
+FIFO,10,3
+LRU,9,4
+OPT,7,6

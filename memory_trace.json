@@ -1,0 +1,350 @@
+{
+  "FIFO": [
+    {
+      "page": 7,
+      "frames": [
+        7
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        7,
+        0
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 1,
+      "frames": [
+        7,
+        0,
+        1
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        3,
+        0
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 4,
+      "frames": [
+        3,
+        0,
+        4
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        0,
+        4,
+        2
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        4,
+        2,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        3,
+        0
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        2,
+        3,
+        0
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        2,
+        3,
+        0
+      ],
+      "status": "HIT"
+    }
+  ],
+  "LRU": [
+    {
+      "page": 7,
+      "frames": [
+        7
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        7,
+        0
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 1,
+      "frames": [
+        7,
+        0,
+        1
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        2,
+        0,
+        1
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        0,
+        1
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 4,
+      "frames": [
+        4,
+        0,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        4,
+        0,
+        2
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        4,
+        3,
+        2
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        0,
+        3,
+        2
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        0,
+        3,
+        2
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        0,
+        3,
+        2
+      ],
+      "status": "HIT"
+    }
+  ],
+  "OPT": [
+    {
+      "page": 7,
+      "frames": [
+        7
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        7,
+        0
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 1,
+      "frames": [
+        7,
+        0,
+        1
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        2,
+        0,
+        1
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        0,
+        1
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 4,
+      "frames": [
+        2,
+        4,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        2,
+        4,
+        3
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        2,
+        4,
+        3
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 0,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "FAULT"
+    },
+    {
+      "page": 3,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "HIT"
+    },
+    {
+      "page": 2,
+      "frames": [
+        2,
+        0,
+        3
+      ],
+      "status": "HIT"
+    }
+  ]
+}

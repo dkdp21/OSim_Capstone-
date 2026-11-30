@@ -1,0 +1,5 @@
+pid,start,completion,waiting,turnaround
+P1,0,16,11,16
+P2,4,7,3,6
+P3,7,20,10,18
+P4,11,22,13,19
